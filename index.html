@@ -1,1 +1,71 @@
-<h1>test</h1>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>Apartment Route Experiment</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="page-header">
+      <h1>Apartment Route Experiment</h1>
+      <p class="subtitle">Participant route and segment-time logger</p>
+    </header>
+
+    <section id="loading-panel" class="panel" aria-live="polite">
+      <p class="status-line"><span class="spinner" aria-hidden="true"></span> Loading and validating the map…</p>
+    </section>
+
+    <section id="error-panel" class="panel error-panel" hidden aria-live="assertive">
+      <h2>Map validation failed</h2>
+      <p>The experiment cannot start until the map is corrected.</p>
+      <ul id="error-list"></ul>
+      <p id="load-help" class="help-text" hidden></p>
+    </section>
+
+    <section id="participant-panel" class="panel" hidden>
+      <h2>Participant</h2>
+      <form id="participant-form" novalidate>
+        <label for="participant-name">Participant name</label>
+        <input
+          id="participant-name"
+          name="participantName"
+          type="text"
+          autocomplete="off"
+          autocapitalize="words"
+          enterkeyhint="go"
+          maxlength="120"
+          placeholder="Enter participant name"
+          required
+        >
+        <p class="help-text">The name will be used in the downloaded CSV filename.</p>
+        <button id="start-button" class="primary-button" type="submit" hidden>Start experiment</button>
+      </form>
+    </section>
+
+    <section id="experiment-panel" class="panel" hidden>
+      <div class="current-location" aria-live="polite" aria-atomic="true">
+        <div class="eyebrow">CURRENT LOCATION</div>
+        <div id="current-node-label" class="current-node-label">—</div>
+        <div id="current-node-id" class="current-node-id"></div>
+      </div>
+
+      <div id="experiment-meta" class="experiment-meta"></div>
+      <h2 id="choice-heading">Where does the participant go next?</h2>
+      <div id="choices" class="choices"></div>
+      <div id="finished-message" class="finished-message" hidden>
+        <h2>Goal reached</h2>
+        <p>The route log is complete. The CSV download has been started.</p>
+        <a id="download-again" class="download-link" href="#" download hidden>Download CSV again</a>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span id="map-status">Map not yet loaded</span>
+    </footer>
+  </main>
+</body>
+</html>

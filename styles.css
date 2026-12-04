@@ -1,0 +1,139 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17212b;
+  background: #f5f7fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 280px;
+  min-height: 100vh;
+  padding: max(16px, env(safe-area-inset-top)) 14px max(24px, env(safe-area-inset-bottom));
+  background: #f5f7fa;
+}
+
+button, input { font: inherit; }
+
+.app-shell {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.page-header { margin: 8px 0 20px; }
+.page-header h1 {
+  margin: 0;
+  font-size: clamp(1.45rem, 5vw, 1.9rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.subtitle { margin: 7px 0 0; color: #5d6874; font-size: 0.95rem; }
+
+.panel {
+  padding: 20px;
+  border: 1px solid #dfe5eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgb(23 33 43 / 5%);
+}
+
+.panel + .panel { margin-top: 16px; }
+.panel h2 { margin: 0 0 16px; font-size: 1.15rem; }
+
+.status-line { display: flex; align-items: center; gap: 10px; margin: 0; color: #495564; }
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #d6dde5;
+  border-top-color: #315f91;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-panel { border-color: #efcaca; background: #fffafa; }
+.error-panel h2 { color: #a52e2e; }
+.error-panel li { margin: 7px 0; overflow-wrap: anywhere; }
+
+label { display: block; margin-bottom: 8px; font-weight: 650; }
+input {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 14px;
+  border: 1px solid #aeb9c5;
+  border-radius: 10px;
+  background: #fff;
+  color: #17212b;
+  font-size: 16px; /* Prevents automatic zoom on focus in mobile Safari. */
+}
+input:focus-visible, button:focus-visible, a:focus-visible {
+  outline: 3px solid #8bb9e7;
+  outline-offset: 2px;
+}
+
+.help-text { margin: 9px 0 0; color: #65717e; font-size: 0.88rem; line-height: 1.45; }
+
+button {
+  width: 100%;
+  min-height: 54px;
+  padding: 13px 16px;
+  border: 1px solid #b9c5d1;
+  border-radius: 11px;
+  background: #f8fafc;
+  color: #17212b;
+  font-weight: 650;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button:active { background: #eaf0f6; }
+button:disabled { opacity: 0.55; cursor: default; }
+.primary-button {
+  margin-top: 18px;
+  border-color: #204f7d;
+  background: #245c91;
+  color: #fff;
+  text-align: center;
+}
+.primary-button:active { background: #19456e; }
+
+.current-location {
+  margin: -2px -2px 20px;
+  padding: 16px;
+  border: 1px solid #cbdced;
+  border-radius: 12px;
+  background: #f0f6fc;
+}
+.eyebrow { color: #536d86; font-size: 0.72rem; font-weight: 750; letter-spacing: 0.09em; }
+.current-node-label { margin-top: 5px; font-size: clamp(1.3rem, 5vw, 1.7rem); font-weight: 750; line-height: 1.2; overflow-wrap: anywhere; }
+.current-node-id { margin-top: 5px; color: #66798b; font-size: 0.8rem; overflow-wrap: anywhere; }
+.experiment-meta { margin: -7px 0 20px; color: #66717c; font-size: 0.88rem; overflow-wrap: anywhere; }
+#choice-heading { margin-bottom: 12px; }
+.choices { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.choice-button { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.choice-button .choice-text { overflow-wrap: anywhere; }
+.choice-button .arrow { flex: 0 0 auto; color: #536d86; font-size: 1.2rem; }
+.finished-message { padding-top: 4px; }
+.finished-message h2 { margin-bottom: 8px; color: #17613d; }
+.finished-message p { margin: 0 0 14px; color: #53616e; line-height: 1.5; }
+.download-link { display: inline-flex; align-items: center; min-height: 48px; color: #174f83; font-weight: 700; }
+.page-footer { margin: 15px 3px 0; color: #78838e; font-size: 0.78rem; }
+[hidden] { display: none !important; }
+
+@media (min-width: 520px) {
+  body { padding-right: 22px; padding-left: 22px; }
+  .panel { padding: 24px; }
+  .choices { grid-template-columns: 1fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
