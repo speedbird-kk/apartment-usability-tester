@@ -239,7 +239,7 @@ function renderChoices() {
 
     const label = document.createElement('span');
     label.className = 'choice-text';
-    label.textContent = `${neighbour.edgeLabel} TO ${destination.nodeLabel}`;
+    label.textContent = `${neighbour.edgeLabel} ---> ${destination.nodeLabel}`;
 
     const arrow = document.createElement('span');
     arrow.className = 'arrow';
