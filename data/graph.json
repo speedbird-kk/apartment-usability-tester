@@ -3,45 +3,18 @@
     "goalNode": "30",
     "nodes": [
         {
-            "nodeId": "entree",
-            "nodeLabel": "entree",
+            "nodeId": "entrance",
+            "nodeLabel": "entrance",
             "neighbours": [
-                {
-                    "nodeId": "12",
-                    "edgeId": "left-red",
-                    "edgeLabel": "left red"
-                },
-                {
-                    "nodeId": "14",
-                    "edgeId": "right-red",
-                    "edgeLabel": "right red"
-                },
                 {
                     "nodeId": "atrium",
-                    "edgeId": "green-1",
-                    "edgeLabel": "green 1"
-                }
-            ]
-        },
-        {
-            "nodeId": "14",
-            "nodeLabel": "14",
-            "neighbours": [
+                    "edgeId": "entrance-atrium",
+                    "edgeLabel": "entrance atrium"
+                },
                 {
-                    "nodeId": "entree",
-                    "edgeId": "left-red",
-                    "edgeLabel": "left red"
-                }
-            ]
-        },
-        {
-            "nodeId": "12",
-            "nodeLabel": "12",
-            "neighbours": [
-                {
-                    "nodeId": "entree",
-                    "edgeId": "right-red",
-                    "edgeLabel": "right red"
+                    "nodeId": "stairs-1",
+                    "edgeId": "entrance-stairs-1",
+                    "edgeLabel": "entrance stairs 1"
                 }
             ]
         },
@@ -50,46 +23,14 @@
             "nodeLabel": "atrium",
             "neighbours": [
                 {
-                    "nodeId": "entree",
-                    "edgeId": "green-1",
-                    "edgeLabel": "green 1"
+                    "nodeId": "entrance",
+                    "edgeId": "entrance-atrium",
+                    "edgeLabel": "entrance atrium"
                 },
                 {
-                    "nodeId": "trappen-2",
-                    "edgeId": "green-2",
-                    "edgeLabel": "green 2"
-                }
-            ]
-        },
-        {
-            "nodeId": "trappen-2",
-            "nodeLabel": "trappen 2",
-            "neighbours": [
-                {
-                    "nodeId": "atrium",
-                    "edgeId": "green-2",
-                    "edgeLabel": "green 2"
-                },
-                {
-                    "nodeId": "30",
-                    "edgeId": "to-30-2",
-                    "edgeLabel": "to 30 from trappen 2"
-                }
-            ]
-        },
-        {
-            "nodeId": "trappen-1",
-            "nodeLabel": "trappen 1",
-            "neighbours": [
-                {
-                    "nodeId": "entree",
-                    "edgeId": "to-trappen",
-                    "edgeLabel": "to trappen"
-                },
-                {
-                    "nodeId": "30",
-                    "edgeId": "to-30-1",
-                    "edgeLabel": "to 30 from trappen 1"
+                    "nodeId": "stairs-2",
+                    "edgeId": "atrium-stairs-2",
+                    "edgeLabel": "atrium stairs 2"
                 }
             ]
         },
@@ -98,14 +39,62 @@
             "nodeLabel": "30",
             "neighbours": [
                 {
-                    "nodeId": "trappen-1",
-                    "edgeId": "to-30-1",
-                    "edgeLabel": "to 30 from trappen 1"
+                    "nodeId": "stairs-2",
+                    "edgeId": "stairs-2-30",
+                    "edgeLabel": "stairs 2 30"
+                }
+            ]
+        },
+        {
+            "nodeId": "stairs-1",
+            "nodeLabel": "stairs 1",
+            "neighbours": [
+                {
+                    "nodeId": "entrance",
+                    "edgeId": "entrance-stairs-1",
+                    "edgeLabel": "entrance stairs 1"
                 },
                 {
-                    "nodeId": "trappen-2",
-                    "edgeId": "to-30-2",
-                    "edgeLabel": "to 30 from trappen 2"
+                    "nodeId": "second-floor",
+                    "edgeId": "stairs-1-second-floor",
+                    "edgeLabel": "stairs 1 second floor"
+                }
+            ]
+        },
+        {
+            "nodeId": "second-floor",
+            "nodeLabel": "second floor",
+            "neighbours": [
+                {
+                    "nodeId": "stairs-1",
+                    "edgeId": "stairs-1-second-floor",
+                    "edgeLabel": "stairs 1 second floor"
+                },
+                {
+                    "nodeId": "stairs-2",
+                    "edgeId": "stairs-2-second-floor",
+                    "edgeLabel": "stairs 2 second floor"
+                }
+            ]
+        },
+        {
+            "nodeId": "stairs-2",
+            "nodeLabel": "stairs 2",
+            "neighbours": [
+                {
+                    "nodeId": "30",
+                    "edgeId": "stairs-2-30",
+                    "edgeLabel": "stairs 2 30"
+                },
+                {
+                    "nodeId": "atrium",
+                    "edgeId": "atrium-stairs-2",
+                    "edgeLabel": "atrium stairs 2"
+                },
+                {
+                    "nodeId": "second-floor",
+                    "edgeId": "stairs-2-second-floor",
+                    "edgeLabel": "stairs 2 second floor"
                 }
             ]
         }
