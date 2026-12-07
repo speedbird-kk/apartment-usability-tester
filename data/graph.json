@@ -1,90 +1,111 @@
 {
-    "startNode": "main-corridor",
-    "goalNode": "goal",
+    "startNode": "entree",
+    "goalNode": "30",
     "nodes": [
         {
-            "nodeId": "main-corridor",
-            "nodeLabel": "main corridor",
+            "nodeId": "entree",
+            "nodeLabel": "entree",
             "neighbours": [
                 {
-                    "nodeId": "stairs",
-                    "edgeId": "red-arrow",
-                    "edgeLabel": "red arrow" 
+                    "nodeId": "12",
+                    "edgeId": "left-red",
+                    "edgeLabel": "left red"
                 },
                 {
-                    "nodeId": "corridor",
-                    "edgeId": "green-arrow",
-                    "edgeLabel": "green arrow"
-                }
-            ]
-        },
-        {
-            "nodeId": "stairs",
-            "nodeLabel": "stairs",
-            "neighbours": [
-                {
-                    "nodeId": "main-corridor",
-                    "edgeId": "red-arrow",
-                    "edgeLabel": "red arrow"
-                }
-            ]
-        },
-        {
-            "nodeId": "corridor",
-            "nodeLabel": "corridor",
-            "neighbours": [
-                {
-                    "nodeId": "main-corridor",
-                    "edgeId": "green-arrow",
-                    "edgeLabel": "green arrow"
+                    "nodeId": "14",
+                    "edgeId": "right-red",
+                    "edgeLabel": "right red"
                 },
                 {
-                    "nodeId": "large-hallway",
-                    "edgeId": "green-door",
-                    "edgeLabel": "green door"
+                    "nodeId": "atrium",
+                    "edgeId": "green-1",
+                    "edgeLabel": "green 1"
+                }
+            ]
+        },
+        {
+            "nodeId": "14",
+            "nodeLabel": "14",
+            "neighbours": [
+                {
+                    "nodeId": "entree",
+                    "edgeId": "left-red",
+                    "edgeLabel": "left red"
+                }
+            ]
+        },
+        {
+            "nodeId": "12",
+            "nodeLabel": "12",
+            "neighbours": [
+                {
+                    "nodeId": "entree",
+                    "edgeId": "right-red",
+                    "edgeLabel": "right red"
+                }
+            ]
+        },
+        {
+            "nodeId": "atrium",
+            "nodeLabel": "atrium",
+            "neighbours": [
+                {
+                    "nodeId": "entree",
+                    "edgeId": "green-1",
+                    "edgeLabel": "green 1"
                 },
                 {
-                    "nodeId": "apartment-14",
-                    "edgeId": "red-door",
-                    "edgeLabel": "red door"
+                    "nodeId": "trappen-2",
+                    "edgeId": "green-2",
+                    "edgeLabel": "green 2"
                 }
             ]
         },
         {
-            "nodeId": "apartment-14",
-            "nodeLabel": "apartment 14",
+            "nodeId": "trappen-2",
+            "nodeLabel": "trappen 2",
             "neighbours": [
                 {
-                    "nodeId": "corridor",
-                    "edgeId": "red-door",
-                    "edgeLabel": "red door"
-                }
-            ]
-        },
-        {
-            "nodeId": "large-hallway",
-            "nodeLabel": "large hallway",
-            "neighbours": [
-                {
-                    "nodeId": "corridor",
-                    "edgeId": "green-door",
-                    "edgeLabel": "green door"
+                    "nodeId": "atrium",
+                    "edgeId": "green-2",
+                    "edgeLabel": "green 2"
                 },
                 {
-                    "nodeId": "goal",
-                    "edgeId": "green-door-2",
-                    "edgeLabel": "green door 2"
+                    "nodeId": "30",
+                    "edgeId": "to-30-2",
+                    "edgeLabel": "to 30 from trappen 2"
                 }
             ]
         },
         {
-            "nodeId": "goal",
-            "nodeLabel": "goal",
+            "nodeId": "trappen-1",
+            "nodeLabel": "trappen 1",
             "neighbours": [
                 {
-                    "nodeId": "large-hallway",
-                    "edgeId": "green-door-2",
-                    "edgeLabel": "green door 2"
+                    "nodeId": "entree",
+                    "edgeId": "to-trappen",
+                    "edgeLabel": "to trappen"
+                },
+                {
+                    "nodeId": "30",
+                    "edgeId": "to-30-1",
+                    "edgeLabel": "to 30 from trappen 1"
+                }
+            ]
+        },
+        {
+            "nodeId": "30",
+            "nodeLabel": "30",
+            "neighbours": [
+                {
+                    "nodeId": "trappen-1",
+                    "edgeId": "to-30-1",
+                    "edgeLabel": "to 30 from trappen 1"
+                },
+                {
+                    "nodeId": "trappen-2",
+                    "edgeId": "to-30-2",
+                    "edgeLabel": "to 30 from trappen 2"
                 }
             ]
         }
