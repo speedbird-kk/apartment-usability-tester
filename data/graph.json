@@ -1,5 +1,5 @@
 {
-    "startNode": "entree",
+    "startNode": "entrance",
     "goalNode": "30",
     "nodes": [
         {
